@@ -10,6 +10,7 @@ class RecepieBase(BaseModel):
     category_id:Optional[int]=None
 
 class RecepieCreate(RecepieBase):
+    pass
 
 class Recepie(RecepieBase):
     id:int
