@@ -7,7 +7,7 @@ from models import Movie,MovieCreate
 app = FastAPI()
 @app.get('/')
 def read_root():
-    return {"Message":"Welcome to teh movies CRUD API"}
+    return {"Message":"Welcome to the movies CRUD API"}
 
 @app.get('/movies/',response_model=List[Movie])
 def read_movies():
