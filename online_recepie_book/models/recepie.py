@@ -1,7 +1,15 @@
-from pydantic import base model
+from pydantic import BaseModel
 
-class RecepieBase()
+class RecepieBase(BaseModel):
+    name:str
+    description:Optional[str]=None
+    ingredients:str
+    instructions:str
+    cuisine:str
+    difficulty:str
+    category_id:Optional[int]=None
 
-class RecepieCreate()
+class RecepieCreate(RecepieBase):
 
-class Recepie
+class Recepie(RecepieBase):
+    id:int
