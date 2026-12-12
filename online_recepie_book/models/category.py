@@ -1,9 +1,14 @@
-from pydantic import base model
+from pydantic import BaseModel
 
-class categoryBase()
+class CategoryBase(BaseModel):
+    name:str
 
-class CategoryCreate()
+class CategoryCreate(CategoryBase):
+    pass
 
-class CategoryResponse()
+class CategoryResponse(BaseModel):
+    id:int
+    name:str
 
-class Category
+class Category(CategoryBase):
+    id:int
