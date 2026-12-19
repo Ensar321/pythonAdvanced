@@ -1,6 +1,7 @@
 from pydantic import BaseModel
+from typing import Optional
 
-class RecepieBase(BaseModel):
+class RecipeBase(BaseModel):
     name:str
     description:Optional[str]=None
     ingredients:str
@@ -9,8 +10,8 @@ class RecepieBase(BaseModel):
     difficulty:str
     category_id:Optional[int]=None
 
-class RecepieCreate(RecepieBase):
+class RecipeCreate(RecipeBase):
     pass
 
-class Recepie(RecepieBase):
+class Recipe(RecipeBase):
     id:int
